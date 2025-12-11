@@ -1,0 +1,158 @@
+Build a complete responsive frontend UI for an educational web platform for kids.
+
+The client is a teacher who wants to upload modules and classes.
+Students will open videos, view notes, and track progress.
+The design must be beautiful, modern, soft, friendly, and glassy, like a mix of Xylem + Byju’s, but with a more calm study tone.
+
+📌 General Requirements
+
+Use React + TailwindCSS
+
+Smooth micro-animations (Framer Motion if possible)
+
+Use Glassmorphism everywhere:
+
+blurred backgrounds
+
+frosted glass panels
+
+translucent cards
+
+3D-glass buttons
+
+Use a purple/blue gradient theme
+
+Soft shadows & rounded corners
+
+Everything must feel like floating UI (3D depth)
+
+📌 Pages to Create
+1️⃣ Home Page
+
+A hero section with:
+
+“Welcome to Your Learning Space”
+
+Floating 3D glass boxes
+
+A big CTA: Start Learning
+
+A section showing:
+
+Latest modules
+
+Categories (Theatre, Dance, Music, Storytelling, English, etc.)
+
+2️⃣ Modules Page
+
+Grid of beautiful glass cards:
+
+Each card shows:
+
+Module thumbnail
+
+Title
+
+Progress bar
+
+“Open Module” glass button
+
+Hover animation: slight 3D tilt + glow.
+
+3️⃣ Video Class Page
+
+A large central glass video player:
+
+On the right: Notes panel
+
+On the left: Lesson list
+
+At bottom: 3D sticky bar with:
+
+Next lesson
+
+Previous lesson
+
+Take Notes (opens a modal)
+
+4️⃣ Notes Page
+
+Editable glass textarea
+
+Save notes
+
+Auto-expand
+
+Smooth fade animations
+
+📌 Components You Must Build
+
+GlassNavBar (3D, frosted, floating top)
+
+GlassButton (3D, glowing, hover rise effect)
+
+GlassCard (tilt-on-hover, depth shadow)
+
+GlassModuleCard (with progress bar)
+
+GlassVideoPlayer UI shell
+
+NotesEditor (glass textarea)
+
+🎨 Design Style
+
+Glassmorphism:
+
+backdrop-blur-xl
+
+bg-white/10
+
+border border-white/20
+
+Glow: shadow-purple-500/30
+
+Colors:
+
+#8B5CF6 (violet)
+
+#6366F1 (indigo)
+
+#14B8A6 (teal accent)
+
+Typography: friendly, round sans-serif
+
+Icons: lucide-react or heroicons
+
+📌 Animation Rules
+
+Every card: gentle float animation
+
+Buttons: 3D press & glow on hover
+
+Page transitions: fade + slide
+
+Video page: animated panels sliding in
+
+📌 Include Dummy Data
+
+6 sample modules
+
+4 demo lessons
+
+Placeholder video URL
+
+Example notes
+
+📌 Output Format
+
+Generate:
+
+Full React code
+
+Tailwind config (with glass + custom colors)
+
+All components in separate files
+
+Pages in /pages/
+
+Assets folder placeholders
